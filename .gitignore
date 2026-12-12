@@ -1,0 +1,7 @@
+node_modules/
+.dream-loop/
+tests/saida/
+web/assets/ph/jacaranda_tree/jacaranda_tree.bin
+.DS_Store
+web/assets/ph/jacaranda_tree/jacaranda_tree.gltf
+web/assets/terceiros/cadeira-escandinava.glb

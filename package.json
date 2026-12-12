@@ -1,0 +1,19 @@
+{
+  "name": "casa-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/servidor.mjs",
+    "vendor": "node scripts/copiar-three.mjs",
+    "test": "node tests/capturar.mjs",
+    "assets": "node scripts/baixar-polyhaven.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.0",
+    "three": "^0.186.0"
+  },
+  "dependencies": {
+    "three-gpu-pathtracer": "^0.0.27",
+    "three-mesh-bvh": "^0.9.18"
+  }
+}

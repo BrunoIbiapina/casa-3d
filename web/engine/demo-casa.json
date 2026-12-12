@@ -1,0 +1,212 @@
+{
+  "versao": 1,
+  "nome": "Casa de teste",
+  "luzes": [
+    {
+      "id": "sala-teto",
+      "nome": "Spots da sala",
+      "area": "Sala",
+      "andar": "Térreo",
+      "tipo": "teto",
+      "cor": "#ffd6a0",
+      "brilhoMax": 9
+    },
+    {
+      "id": "sala-luminaria",
+      "nome": "Luminária de chão",
+      "area": "Sala",
+      "andar": "Térreo",
+      "tipo": "luminaria",
+      "cor": "#ffc27a",
+      "brilhoMax": 6
+    },
+    {
+      "id": "tv",
+      "nome": "TV",
+      "area": "Sala",
+      "andar": "Térreo",
+      "tipo": "tela",
+      "cor": "#8fb8ff",
+      "brilhoMax": 3
+    },
+    {
+      "id": "cozinha-pendentes",
+      "nome": "Pendentes da ilha",
+      "area": "Cozinha",
+      "andar": "Térreo",
+      "tipo": "pendente",
+      "cor": "#ffcf8a",
+      "brilhoMax": 9
+    },
+    {
+      "id": "jantar-pendente",
+      "nome": "Pendente da mesa",
+      "area": "Jantar",
+      "andar": "Térreo",
+      "tipo": "pendente",
+      "cor": "#ffcb85",
+      "brilhoMax": 8
+    },
+    {
+      "id": "escada-fita",
+      "nome": "Fita da escada",
+      "area": "Escada",
+      "andar": "Térreo",
+      "tipo": "fita",
+      "cor": "#ffd9a8",
+      "brilhoMax": 3
+    },
+    {
+      "id": "quarto-teto",
+      "nome": "Plafon do quarto",
+      "area": "Quarto",
+      "andar": "Superior",
+      "tipo": "teto",
+      "cor": "#ffe2bd",
+      "brilhoMax": 8
+    },
+    {
+      "id": "quarto-cabeceira",
+      "nome": "Abajures",
+      "area": "Quarto",
+      "andar": "Superior",
+      "tipo": "luminaria",
+      "cor": "#ffbf73",
+      "brilhoMax": 4
+    },
+    {
+      "id": "escritorio-luminaria",
+      "nome": "Luminária da mesa",
+      "area": "Escritório",
+      "andar": "Superior",
+      "tipo": "luminaria",
+      "cor": "#ffe7c6",
+      "brilhoMax": 5
+    },
+    {
+      "id": "banheiro-teto",
+      "nome": "Luz do banheiro",
+      "area": "Banheiro",
+      "andar": "Superior",
+      "tipo": "teto",
+      "cor": "#fff1dc",
+      "brilhoMax": 8
+    },
+    {
+      "id": "varanda",
+      "nome": "Arandelas da varanda",
+      "area": "Varanda",
+      "andar": "Superior",
+      "tipo": "arandela",
+      "cor": "#ffc985",
+      "brilhoMax": 6
+    },
+    {
+      "id": "jardim-balizadores",
+      "nome": "Balizadores do caminho",
+      "area": "Jardim",
+      "andar": "Jardim",
+      "tipo": "balizador",
+      "cor": "#ffc477",
+      "brilhoMax": 3
+    },
+    {
+      "id": "jardim-arvores",
+      "nome": "Luz das oliveiras",
+      "area": "Jardim",
+      "andar": "Jardim",
+      "tipo": "arvore",
+      "cor": "#ffd29a",
+      "brilhoMax": 40
+    },
+    {
+      "id": "piscina",
+      "nome": "Luz do espelho d'água",
+      "area": "Jardim",
+      "andar": "Jardim",
+      "tipo": "piscina",
+      "cor": "#5fe3ff",
+      "brilhoMax": 6
+    }
+  ],
+  "paradasHora": [
+    {
+      "nome": "Nascer",
+      "hora": 6.3
+    },
+    {
+      "nome": "Dia",
+      "hora": 12
+    },
+    {
+      "nome": "Pôr do sol",
+      "hora": 17.6
+    },
+    {
+      "nome": "Hora azul",
+      "hora": 18.5
+    },
+    {
+      "nome": "Noite",
+      "hora": 21.5
+    }
+  ],
+  "cenas": [
+    {
+      "id": "dia",
+      "nome": "Dia",
+      "hora": 10,
+      "luzes": {}
+    },
+    {
+      "id": "por-do-sol",
+      "nome": "Pôr do sol",
+      "hora": 17.6,
+      "luzes": {
+        "sala-luminaria": 60,
+        "cozinha-pendentes": 55,
+        "jantar-pendente": 45,
+        "quarto-cabeceira": 45,
+        "jardim-balizadores": 70,
+        "jardim-arvores": 60
+      }
+    },
+    {
+      "id": "noite",
+      "nome": "Noite",
+      "hora": 21.5,
+      "luzes": {
+        "sala-teto": 80,
+        "sala-luminaria": 90,
+        "cozinha-pendentes": 100,
+        "jantar-pendente": 90,
+        "escada-fita": 100,
+        "quarto-teto": 70,
+        "quarto-cabeceira": 90,
+        "escritorio-luminaria": 90,
+        "banheiro-teto": 80,
+        "varanda": 100,
+        "jardim-balizadores": 100,
+        "jardim-arvores": 100,
+        "piscina": 100
+      }
+    },
+    {
+      "id": "cinema",
+      "nome": "Cinema",
+      "hora": 22,
+      "luzes": {
+        "sala-luminaria": 22,
+        "tv": 100,
+        "quarto-cabeceira": 20,
+        "jardim-balizadores": 30
+      }
+    },
+    {
+      "id": "apagar",
+      "nome": "Apagar tudo",
+      "hora": null,
+      "luzes": {}
+    }
+  ]
+}
