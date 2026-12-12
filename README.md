@@ -4,14 +4,16 @@ Casa moderna de dois andares, com jardim e piscina, desenhada no navegador com t
 
 ![A casa à noite, com as luzes acesas](docs/midia/geral-noite.jpg)
 
-[▶ Vídeo de apresentação (30 s)](docs/midia/casa-3d.mp4)
+[▶ Baixar o vídeo de apresentação (MP4, 30 s, 20 MB)](https://github.com/BrunoIbiapina/casa-3d/raw/main/docs/midia/casa-3d.mp4)
 
 ![Do dia à noite](docs/midia/dia-noite.gif)
 
-| | |
-|---|---|
-| ![Fim de tarde](docs/midia/geral-por-do-sol.jpg) | ![Lateral à noite](docs/midia/lateral-noite.jpg) |
-| ![Cozinha, jantar e escada de vidro](docs/midia/interior-noite.jpg) | ![Piscina à noite](docs/midia/piscina-noite.jpg) |
+<p>
+  <img src="docs/midia/geral-por-do-sol.jpg" alt="Fim de tarde" width="49%">
+  <img src="docs/midia/lateral-noite.jpg" alt="Lateral à noite" width="49%">
+  <img src="docs/midia/interior-noite.jpg" alt="Cozinha, jantar e escada de vidro" width="49%">
+  <img src="docs/midia/piscina-noite.jpg" alt="Piscina à noite" width="49%">
+</p>
 
 ## O que dá para fazer
 
